@@ -14,6 +14,11 @@ uv run --locked python -m jupyter lab
 
 Select the kernel from this project's `.venv`. The CNN notebooks select CUDA when PyTorch is available or otherwise train on CPU.
 
+## Frontend
+
+Open [frontend/index.html](frontend/index.html) directly in a browser. The dashboard starts with a sample night. Select **Import night** to load a CSV with one row per minute, a `time` (HH:MM) or `minute_index` column, and a `bpm` column. Leave missing BPM readings blank. Add an optional `stage` column (Awake, Light, Deep, or REM) to compare predictions with the wearable labels. Switch between **SHHS original** and **Xiaomi fine-tuned** to inspect the predicted stages and heart-rate chart, or select **Export CSV** to save the results. Sample files are in [frontend/example/](frontend/example/). Predictions run in the browser without a backend, and imported files stay on your device.
+
+
 ## Experiments and data
 
 - **CNN + BiLSTM:** notebooks in `training_scripts/cnn_lstm/`.
